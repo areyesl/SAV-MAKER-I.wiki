@@ -1,5 +1,3 @@
-## Introduction
-
 The SAV MAKER I is an “open hardware” project made in Spain and based on the popular [vinciDuino board](https://bitbucket.org/fmalpartida/vinciduino/wiki/Home), predecessor of Arduino's Leonardo board and fully compatible with it. 
 
 ![SAV MAKER I Rev A] (https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/SAV%20MAKER%20I%20Rev%20A%20-%20PCBs.JPG)
