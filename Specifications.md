@@ -15,7 +15,7 @@ The SAV MAKER I has the same form factor and connectors as the Arduino Pro, howe
 - **EEPROM**: 1 KB
 - **Clock Speed**: 16 MHz
 
-![SAV MAKER I schematic](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/src/SAV%20MAKER%20I%20schematic.pdf)
+[SAV MAKER I schematic](https://github.com/fmalpartida/SAV-MAKER-I/blob/master/src/SAV%20MAKER%20I%20schematic.pdf)
 
 ### Supply
 The SAV MAKER I can be powered via the USB connection or with a 5V external power supply. The power source is selected 
