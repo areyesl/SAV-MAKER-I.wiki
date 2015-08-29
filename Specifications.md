@@ -76,3 +76,14 @@ A SoftwareSerial library allows for serial communication on any of the SAV MAKER
 
 The ATmega32U4 also supports I2C (TWI) and SPI communication. The Arduino software includes a Wire library to simplify use 
 of the I2C bus; see the documentation for details. For SPI communication, use the SPI library.
+
+## Automatic (Software) Reset
+Rather than requiring a physical press of the reset button before an upload, the SAV MAKER I is designed in a way that 
+allows it to be reset by software running on a connected computer. 
+
+You may also be able to disable the auto-reset by connecting a 10uF Capacitor from Reset line to GND.
+
+## Overcurrent Protection
+The SAV MAKER I has 2 resettable polyfuse that protects your computer’s USB ports from shorts and over-current. 
+Although most computers today provide their own internal protection, the fuse gives you that extra layer. 
+If more than 500 mA is required, the fuse will automatically break the connection until the short or overload is removed.
