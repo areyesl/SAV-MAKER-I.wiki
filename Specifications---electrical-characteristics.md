@@ -10,4 +10,4 @@ Measurement conditions:
 * **Vertical range:** 10mV/div
 * **Probe setting:** 10X, 150MHz bandwidth
 
-<img src="/images/performance/5V_SUPPLY_NOISE.jpg" alt="5V rail noise" width="600">
+<img src="master/images/performance/5V_SUPPLY_NOISE.jpg" alt="5V rail noise" width="600">
