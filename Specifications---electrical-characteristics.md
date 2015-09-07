@@ -1,9 +1,22 @@
 # Electrical characteristics
 
+## IO dynamic characteristics
+
+Measurement conditions:
+* **DC supply:** 5V, Rigol DP832
+* **Coupling:** DC
+* **Bandwidth limitation:** None
+* **Time base:** 5ns/div
+* **Vertical range:** 1V/div
+* **Probe setting:** 10X, 150MHz bandwidth
+
+<img src="https://github.com/fmalpartida/SAV-MAKER-I/blob/master/images/performance/IO_OUT_RISE.jpg" alt="IO output" width="500">
+
+* **Raise time**: 3.7ns
+
+Slight overshot due to impedance mismatch.
+
 ## Supply characteristics
-
-
-***
 
 ### 5V Supply
 
