@@ -12,29 +12,29 @@ To do this, the first thing that you must do is to find their references on the 
 Most of components will be placed using the same way as this capacitors, so we are going to explain how you can do it:  
 1. Heat a pad (metallic square) with the soldering iron and put a point of tin on top of it.  
 2. Take a component with the tweezers, you put it near the point of tin of the PCB, heat again the tin with the soldering iron and press the component until it place correctly.  
-https://drive.google.com/open?id=0B4HsbZsAB48wQ1Rtd1Rpd0dKdnM  
+https://drive.google.com/file/d/0B4HsbZsAB48wQ1Rtd1Rpd0dKdnM/view?usp=sharing  
 3. Put some tin on the other component's side and heat it.  
-https://drive.google.com/open?id=0B4HsbZsAB48wS21fNG1CZnBTVW8  
+https://drive.google.com/file/d/0B4HsbZsAB48wS21fNG1CZnBTVW8/view?usp=sharing  
 4. For a better tin's fixation, put some flux and heat again the two sides of component where you have put the tin.  
   
 When the capacitors are placed, the next thing to do is to place the resonator (Y1). This component is very small and we have to be careful because it is very difficult to place it.  
-https://drive.google.com/open?id=0B4HsbZsAB48wbWxGdXBSSlhMems  
+https://drive.google.com/file/d/0B4HsbZsAB48wbWxGdXBSSlhMems/view?usp=sharing  
   
 Next step is to place a 10µF capacitor, this one is polarized (positive side of it with the curve part of the PCB), on this position (C6). You can see it in the next photo (the capacitor is inside of a red circle and the positive and negative sides are painted in red too). Also, we are going to place a 4.7nF, without polarize, on this position. (C7).  
-https://drive.google.com/open?id=0B4HsbZsAB48weEd0SEhXMFRPTjg  
+https://drive.google.com/file/d/0B4HsbZsAB48weEd0SEhXMFRPTjg/view?usp=sharing  
 This is a photo of the PCB after the first components are placed.  
   
 Then you have to place 3 no polarized capacitors of 1µF value on their PCB references (C3, C4, and C12).  
-https://drive.google.com/open?id=0B4HsbZsAB48wam1Va0dpdW5oNTA  
+https://drive.google.com/file/d/0B4HsbZsAB48wam1Va0dpdW5oNTA/view?usp=sharing  
   
 Next components will be 2 resistances of 10KΩ value, on their established places (R2 and R9). The process to place this component is the same process that we have used to place the capacitors as we have explained previously.  
-https://drive.google.com/open?id=0B4HsbZsAB48wWmNNc0RLdXV5WWM  
+https://drive.google.com/file/d/0B4HsbZsAB48wWmNNc0RLdXV5WWM/view?usp=sharing  
   
 Resistance of 1MΩ on their position (R1):  
-https://drive.google.com/open?id=0B4HsbZsAB48wSlJId1ljcFd0VDg  
+https://drive.google.com/file/d/0B4HsbZsAB48wSlJId1ljcFd0VDg/view?usp=sharing  
   
 Last resistances to place are 2 of 22Ω value, and they are placed on their positions (R4 and R5). Also, we are going to place 1 resistance of 2.2KΩ value in this position (R11).  
-https://drive.google.com/open?id=0B4HsbZsAB48wUWpZZ0RfdXpaVjA  
+https://drive.google.com/file/d/0B4HsbZsAB48wUWpZZ0RfdXpaVjA/view?usp=sharing  
   
 The next component is probably the most difficult to place on the PCB: the microprocessor (“micro”), because of the quantity of side-whiskers that it has and the fixation process.  
 Because the process of fixation of the microprocessor is not the same as the process to place the capacitors, we are going to explain it:  
@@ -46,28 +46,28 @@ Because the process of fixation of the microprocessor is not the same as the pro
 6. Take a drop of tin with the soldering iron and you drag it carefully through the side-whiskers of one side of the micro to fix them to the PCB. Be careful with not to do bridges between the side-whiskers because this produces short-circuits.  
 7. Repeat with the other sides of the micro.  
 When the process has finished, the microprocessor will be on his correct position.  
-https://drive.google.com/open?id=0B4HsbZsAB48wOXBZQ3pDU3EtMDg  
+https://drive.google.com/file/d/0B4HsbZsAB48wOXBZQ3pDU3EtMDg/view?usp=sharing  
   
 The next is to put the USB, he has two parts: the four normal solder’s pin (4 corners), and the other hand, the pins like the microprocessor that they follow the steps of the last explication.  
-https://drive.google.com/open?id=0B4HsbZsAB48wUXBUUTdWbDFSbFU  
+https://drive.google.com/file/d/0B4HsbZsAB48wUXBUUTdWbDFSbFU/view?usp=sharing  
   
 Coming up next, two components more are placed in their positions (F2 & L1) with superficial solder like we have explicated previously.  
-https://drive.google.com/open?id=0B4HsbZsAB48wN1VjY2tZSEVUVDQ  
+https://drive.google.com/file/d/0B4HsbZsAB48wN1VjY2tZSEVUVDQ/view?usp=sharing  
   
 The following component placed is the LED (PWR), we must take into account his polarization. You can place it easily if you look below the LED.  
-https://drive.google.com/open?id=0B4HsbZsAB48wSUZrdWw1RHBxeDA  
+https://drive.google.com/file/d/0B4HsbZsAB48wSUZrdWw1RHBxeDA/view?usp=sharing  
   
 After, we place the diode, be carefully, it must place the diode’s line in the same position of the PCB's line (D1), this is because the diodes have polarization.  
-https://drive.google.com/open?id=0B4HsbZsAB48waHhnVk4xaDA4Vms  
+https://drive.google.com/file/d/0B4HsbZsAB48waHhnVk4xaDA4Vms/view?usp=sharing  
   
 The last component placed is a connector (pins).  
-https://drive.google.com/open?id=0B4HsbZsAB48wVVR2ckYwbG5Hd2c  
+https://drive.google.com/file/d/0B4HsbZsAB48wVVR2ckYwbG5Hd2c/view?usp=sharing  
   
 PCB will stay this way after that the students have placed all components.  
   
 Finished this process, we performed a test with the oscilloscope for see that all connections are good, because it can have errors. In addition, it places the push-button of reset. Also, we download the firmware boot loader necessary for the correct operation.  
 The final appearance to present the SAV MAKER I is the following:  
-https://drive.google.com/open?id=0B4HsbZsAB48wVDJIdFQtZTFNb2c  
+https://drive.google.com/file/d/0B4HsbZsAB48wVDJIdFQtZTFNb2c/view?usp=sharing  
   
 Finally, we have to place lines of pins near of the perimeter of the PCB, in order to facilitate the connection thereof with circuits created to use it.  
   
@@ -85,5 +85,5 @@ Special collaboration of:
 Malpartida, Francisco.  
   
   
-PDF file: https://drive.google.com/open?id=0B4HsbZsAB48wT3NESXU2QWU5WVE  
+PDF file: https://drive.google.com/file/d/0B4HsbZsAB48wT3NESXU2QWU5WVE/view?usp=sharing  
   
