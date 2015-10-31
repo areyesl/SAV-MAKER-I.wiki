@@ -1,5 +1,5 @@
 #Under construction
-
+![](https://github.com/fmalpartida/SAV-MAKER-I/issues/1)
 We are going to describe the process to assemble the SAV MAKER I, it is done by the students of Creative Electronics of Telecom Engineering in UMA ("Universidad de Málaga").   
 
 The first is to present original PCB like this one:  
