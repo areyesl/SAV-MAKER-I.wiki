@@ -1,6 +1,6 @@
 #Under construction
 
-We are going to describe the process to assemble the SAV MAKER I, it is done by the students of Creative Electronics of Telecom Engineering in UMA ("Universidad de Málaga").   
+We are going to describe the process to assemble the SAV MAKER I, it is done by the students of Creative Electronics, a BEng Electronic Engineering 4th year module at the University of Malaga, School of Telecommunication (http://etsit.uma.es/).   
 
 The first is to present original PCB like this one:  
 https://drive.google.com/file/d/0B4HsbZsAB48wNEZuM29PeklDNDg/view?usp=sharing  
