@@ -19,7 +19,7 @@ https://drive.google.com/file/d/0B4HsbZsAB48wS21fNG1CZnBTVW8/view?usp=sharing
   
 When the capacitors are placed, the next thing to do is to place the resonator (Y1). This component is very small and we have to be careful because it is very difficult to place it.  
 https://drive.google.com/file/d/0B4HsbZsAB48wbWxGdXBSSlhMems/view?usp=sharing  
-  
+  /Users/MYN/Documents/UMA/Creativa/imagen5.JPG
 Next step is to place a 10µF capacitor, this one is polarized (positive side of it with the curve part of the PCB), on this position (C6). You can see it in the next photo (the capacitor is inside of a red circle and the positive and negative sides are painted in red too). Also, we are going to place a 4.7nF, without polarize, on this position. (C7).  
 https://drive.google.com/file/d/0B4HsbZsAB48weEd0SEhXMFRPTjg/view?usp=sharing  
 This is a photo of the PCB after the first components are placed.  
