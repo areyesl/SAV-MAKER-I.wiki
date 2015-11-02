@@ -2,9 +2,8 @@
 
 We are going to describe the process to assemble the SAV MAKER I, it is done by the students of Creative Electronics, a BEng Electronic Engineering 4th year module at the University of Malaga, School of Telecommunication (http://etsit.uma.es/).   
 
-The first is to present original PCB like this one: 
-https://drive.google.com/file/d/0B4HsbZsAB48wNEZuM29PeklDNDg/view?usp=sharing
-  
+The first is to present original PCB like this one:  
+https://drive.google.com/file/d/0B4HsbZsAB48wNEZuM29PeklDNDg/view?usp=sharing  
 As you can see, there isn't any component on the PCB.  
   
 The first step is to place 7 capacitors of 0.1µF value, without polarize, on their respective places (C1, C2, C5, C9, C10, C13 and C14).  
